@@ -1,0 +1,8 @@
+Le classement :
+Avec tous les postes allumés, la carte met 6120 microsecondes. Le poste le plus cher est post_traitement : le couper rend 1140 microsecondes, soit environ un sixième du temps total. Viennent ensuite ombres (410), textures (230) et brouillard (30). Les ombres, que l'on croit souvent être le poste le plus lourd, coûtent ici presque trois fois moins que le post-traitement. Ce classement vaut pour cette scène et cette résolution : il n'est pas vrai en général, seule la mesure, un interrupteur à la fois, le dit. La somme des coûts est 590 microsecondes, et il reste 5530 microsecondes qu'aucun interrupteur ne touche.
+
+La surprise :
+instanciation a un coût de -1220 : couper ce poste fait passer la carte de 6120 à 7340 microsecondes, donc on perd du temps au lieu d'en gagner. Ce n'est pas une erreur de mesure. Ce poste est un gain : il regroupe des objets identiques en peu d'ordres de dessin, et sans lui il faut soumettre beaucoup plus d'ordres. Un coût négatif veut dire que le poste fait gagner plus qu'il ne coûte. Il ne faut surtout pas le couper pour économiser, et il tire le total vers le bas : la somme des coûts n'est que de 590 parce que ce poste en retire 1220.
+
+Ce qui dépend des pixels :
+Le coût qui grossirait en montant la résolution est celui d'un effet appliqué à l'écran, ici le post-traitement : il travaille sur chaque pixel de l'image, donc son coût suit leur nombre, qui augmente avec le carré de l'échelle. À l'inverse, les ombres suivent ce qu'il y a à dessiner : une scène plus riche les alourdit, une résolution plus haute ne les change pas autant. Les chiffres rendus ne permettent pas de dire si textures et brouillard suivent aussi les pixels : pour le savoir, il faudrait refaire les mesures à une autre échelle.
