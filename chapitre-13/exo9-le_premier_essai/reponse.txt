@@ -1,0 +1,11 @@
+Le moment d'arrêt :
+L'observateur aurait dû arrêter à 150 secondes, au premier signe noté : le silence. La règle est d'arrêter au premier signe, sans attendre un deuxième signe ni que la personne dise qu'elle ne va pas bien. L'essai a duré 300 secondes : il y a donc 150 secondes de trop. Pendant ce temps de trop, la personne a subi une seconde rotation (de 170 à 230 secondes, très forte) et a montré un deuxième signe, la pâleur, à 190 secondes. Continuer après le premier signe n'est jamais une réussite, même si la personne répond que ça va. Et on ne demande pas « ça va ? » toutes les dix secondes : on regarde les signes.
+
+La cause probable :
+Le premier signe arrive à 150 secondes, pendant un mouvement peu risqué : une vitesse constante, de 110 à 170 secondes, au risque faible. Mais le malaise s'accumule, et le moment où il se voit n'est pas celui de sa cause. Avant l'arrêt, la personne a passé 15 secondes en accélération (de 60 à 75, risque fort) puis 35 secondes en rotation (de 75 à 110, risque très fort) : cela fait 50 secondes de conflit sur les 150 écoulées, soit un tiers du temps. Le dernier segment fort s'est terminé à 110 secondes, 40 secondes avant le signe. Le silence est donc la trace de l'accélération et de la rotation qui précèdent, et pas de la vitesse constante en cours. Si on accusait le mouvement en cours au moment du signe, on corrigerait la mauvaise chose.
+
+Les trois questions :
+Après l'essai, je poserais ces trois questions.
+1. Avez-vous eu mal au cœur ? La réponse est oui ou non : elle dit que quelque chose n'allait pas, mais pas où ni quand.
+2. De 1 à 10, quelle note donnez-vous au confort ? Cette note est subjective et dépend de la politesse ou de la fierté de la personne : elle ne dit pas quoi corriger.
+3. À quel moment précis avez-vous senti le premier signe, et que faisiez-vous à cet instant ? C'est celle qui donne une réponse exploitable, parce qu'elle désigne un moment que je peux comparer au journal de l'observateur, et donc retrouver le mouvement à corriger. Comme la mémoire place souvent le moment après sa cause, je compare sa réponse au journal, et je regarde les segments qui précèdent.
